@@ -1,5 +1,14 @@
 # College of Experts (CoE)
 
+> ## What's New — Closing the CoE Loop: Post-Pruned Repair & Enhancement Training (`ppret`)
+>
+> → **[WHITEPAPER_PPRET_December_2026.md](WHITEPAPER_PPRET_December_2026.md)** ([doi:10.5281/zenodo.24914643](https://doi.org/10.5281/zenodo.24914643)) for the full paper, ablations, and benchmarks.  
+> → **Trained GGUF release:** [JThomas-CoE/coe-qwen3.6-hc-coding_python-ppret-r25-19b-a3b-q4_k_m](https://huggingface.co/JThomas-CoE/coe-qwen3.6-hc-coding_python-ppret-r25-19b-a3b-q4_k_m) (13.38 GB, zero size growth vs. pruned base).
+>
+> Two lightweight, exact-grid fused post-pruning training stages (~4.7 hours total on a single consumer AMD Ryzen AI Max APU) repair think-on loop collapse in a 50%-pruned `Qwen3.6-35B-A3B` Python specialist (`256 → 128` experts/layer) and lift it past the 22.66 GB unpruned parent on DS-1000 (**34.7/54.3** vs. 29.3/52.7, 2.7× fewer try-1 tokens), HumanEval (**161/164** raw, 151 loop-clean vs. 160/78), and think-on LiveCodeBench-75 (**52.0/75** vs. 29.7/75), while reaching **242/354** on zero-overlap BigCodeBench clean-354.
+>
+> *Prior milestone preserved below:*
+
 > ## What's New — Gemma4 Automated Domain Specialist Model Generator and Proof of Domain Localization in Parameter Space
 >
 > → **[gemma4/README.md](gemma4/README.md)** for the full pipeline, benchmarks, and findings.
